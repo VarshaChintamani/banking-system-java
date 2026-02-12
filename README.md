@@ -132,3 +132,6 @@ Java Developer | OOP | Collections | Problem Solving
 
 ---
 
+![Java](https://img.shields.io/badge/Language-Java-orange)
+![OOP](https://img.shields.io/badge/Concept-OOP-blue)
+![Status](https://img.shields.io/badge/Project-In_Progress-orange)
